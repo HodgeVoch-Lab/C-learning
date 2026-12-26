@@ -30,6 +30,9 @@ int dd=(int)pi;
 
 
 
+
+
+
 // sizeof 显示数据类型的大小
 printf("整数类型的大小：%lu\n",sizeof(int));
 
