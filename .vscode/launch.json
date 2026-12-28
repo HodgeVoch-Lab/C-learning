@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "name": "C: Run active file (GCC)",
+      "cwd": "${fileDirname}",
+      "MIMode": "gdb",
+      "miDebuggerPath": "D:\\Program Files (x86)\\Dev-Cpp\\MinGW64\\bin\\gdb.exe",
+      "preLaunchTask": "C/C++: gcc.exe 生成活动文件",
+      "args": [],
+      "request": "launch",
+      "externalConsole": false,
+      "type": "cppdbg"
+    }
+  ]
+}
