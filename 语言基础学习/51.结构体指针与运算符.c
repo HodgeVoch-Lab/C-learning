@@ -11,7 +11,7 @@ int main()
 
 //指针也能指向一个完整的结构体变量
 struct Student s;
-int *p=&s;
+struct Student *p=&s;
 
 
 //使用指针访问成员
