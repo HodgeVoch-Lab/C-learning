@@ -1,0 +1,10 @@
+编译
+gcc -c main.c -o main.o
+gcc -c student.c -o student.o
+
+链接
+gcc main.o student.o -o main.exe
+
+头文件不用编译和链接
+
+
